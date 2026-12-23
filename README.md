@@ -20,6 +20,7 @@
 
 
 
+
 ---
 
 ## 为什么人物资产必须是中性表情？以及画风为什么会割裂？
@@ -32,7 +33,11 @@
 
 | 勇者原图 | 勇者人物资产 | 勇者剑道具 |
 | :---: | :---: | :---: |
-| <img src="./勇者原图.png" width="260" /> | <img src="./勇者人物资产.png" width="260" /> | <img src="./勇者剑道具.png" width="260" /> |
+| <img width="1672" height="941" alt="勇者原图" src="https://github.com/user-attachments/assets/038f4e2a-e008-4afd-b07b-8a2e88438bfb" />
+  |       
+
+  | <img width="1672" height="941" alt="勇者剑道具" src="https://github.com/user-attachments/assets/3f82cfef-2d2a-4ba0-84dc-35017d7a0200" />
+ |
 
 ---
 
@@ -41,10 +46,18 @@
 > 提示词记录点击查看：[所用的视频提示词.txt](./所用的视频提示词.txt)
 
 ### 三国杀画风尝试
-（把电脑里的 `三国杀画风尝试.mp4` 直接拖到这里替换这一行）
+
+
+https://github.com/user-attachments/assets/29993d13-397f-4f0d-b06a-a2384b928739
+
+
 
 ### 小鬼当家对标
-（把电脑里的 `小鬼当家对标.mp4` 直接拖到这里替换这一行）
+
+
+https://github.com/user-attachments/assets/abd9f6c0-d0cf-45fc-bcf4-1a74c9587a6d
+
+
 
 ---
 
