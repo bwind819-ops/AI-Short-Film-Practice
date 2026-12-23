@@ -1,4 +1,4 @@
-[所用的视频提示词.txt](https://github.com/user-attachments/files/36754467/default.txt)# AI-Short-Film-Practice
+(https://github.com/user-attachments/files/36754467/default.txt)# AI-Short-Film-Practice
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-a34b4b)](https://github.com/the-shop/mitnc)
 
 # AIGC 实战资产制作 Skills（人物 / 场景 / 道具）
