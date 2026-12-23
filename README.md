@@ -1,6 +1,8 @@
 # AI-Short-Film-Practice
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-a34b4b)](https://github.com/the-shop/mitnc)
 
+**简体中文** · [English](./README_EN.md) · [日本語](./README_JA.md)
+
 # AIGC 实战资产制作 Skills（人物 / 场景 / 道具）
 
 我花了AIGC平台十万积分后表示，现有网络上，不论是付费，还是博主分享的，制作AIGC的skill，几乎都是垃圾！因为我买过，也看过那些skill。
